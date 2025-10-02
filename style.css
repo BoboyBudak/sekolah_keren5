@@ -1,0 +1,110 @@
+/* Reset default margin dan padding */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Style body */
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f7fa;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #004080;
+  color: white;
+  padding: 15px 40px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.3);
+}
+
+header img {
+  width: 60px;
+  height: auto;
+  margin-right: 15px;
+}
+
+header h1 {
+  font-size: 24px;
+  letter-spacing: 1px;
+}
+
+/* Navigasi */
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  transition: all 0.3s ease-in-out;
+  position: relative;
+}
+
+/* Animasi hover link */
+nav ul li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0;
+  height: 3px;
+  background: #ffcc00;
+  transition: width 0.3s ease-in-out;
+}
+
+nav ul li a:hover::after {
+  width: 100%;
+}
+
+nav ul li a:hover {
+  color: #ffcc00;
+  transform: scale(1.1);
+}
+
+/* Konten utama */
+main {
+  padding: 40px;
+  min-height: 70vh;
+}
+
+/* Footer */
+footer {
+  background: #00264d;
+  color: #fff;
+  text-align: center;
+  padding: 15px 10px;
+  margin-top: 30px;
+  font-size: 14px;
+  border-top: 4px solid #ffcc00;
+}
+
+footer p {
+  margin: 5px 0;
+}
+/* Gambar gedung sekolah */
+.school-image {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.school-image img {
+  width: 50%;            /* ukuran gambar diperkecil jadi 50% */
+  max-width: 600px;      /* batasi ukuran maksimum */
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease;
+}
+
+.school-image img:hover {
+  transform: scale(1.05); /* efek zoom ringan saat hover */
+}
